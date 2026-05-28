@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kennedy Muuo Vicky | ICT Graduate & Software Developer</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts: Syne + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ LOADING SCREEN ═══════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">KMV</div>
+      <div class="loader-bar"><span></span></div>
+      <p class="loader-text">Initialising portfolio…</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+        <span class="brand-bracket">&lt;</span>KMV<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 ms-auto order-lg-last">
+        <!-- Dark/Light toggle -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle nav">
+          <span class="hamburger"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section id="hero" class="hero-section d-flex align-items-center">
+    <!-- Background grid + blobs -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="container position-relative z-2">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7">
+          <p class="hero-greeting" data-aos="fade-up" data-aos-delay="100">👋 Hello, World! I'm</p>
+          <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">
+            Kennedy<br />
+            <span class="name-accent">Muuo Vicky</span>
+          </h1>
+          <div class="hero-title" data-aos="fade-up" data-aos-delay="300">
+            ICT Graduate &nbsp;|&nbsp; Software Developer &nbsp;|&nbsp; IT Support Specialist
+          </div>
+
+          <!-- Typing effect -->
+          <p class="hero-typing" data-aos="fade-up" data-aos-delay="400">
+            I build <span id="typed-text" class="typed-highlight"></span><span class="typed-cursor">|</span>
+          </p>
+
+          <p class="hero-intro mt-3" data-aos="fade-up" data-aos-delay="500">
+            A passionate ICT professional driven by curiosity and a love for elegant code. 
+            I transform complex challenges into seamless digital experiences — from robust 
+            backend systems to intuitive frontends and rock-solid network infrastructure.
+          </p>
+
+          <div class="hero-cta d-flex flex-wrap gap-3 mt-4" data-aos="fade-up" data-aos-delay="600">
+            <a href="#contact" class="btn btn-primary-custom">
+              <i class="fa-solid fa-paper-plane me-2"></i>Hire Me
+            </a>
+            <a href="#" class="btn btn-outline-custom" download>
+              <i class="fa-solid fa-file-arrow-down me-2"></i>Download CV
+            </a>
+          </div>
+
+          <!-- Social row -->
+          <div class="hero-socials mt-4" data-aos="fade-up" data-aos-delay="700">
+            <a href="mailto:kendayroh1@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://wa.me/254705556565" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Avatar card -->
+        <div class="col-lg-5 text-center" data-aos="zoom-in" data-aos-delay="300">
+          <div class="avatar-card">
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <span>KMV</span>
+              </div>
+            </div>
+            <div class="avatar-badge badge-1"><i class="fa-solid fa-code"></i> Dev</div>
+            <div class="avatar-badge badge-2"><i class="fa-solid fa-network-wired"></i> Net</div>
+            <div class="avatar-badge badge-3"><i class="fa-solid fa-headset"></i> IT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-indicator">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+
+      <div class="row gy-5 align-items-center mt-2">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-visual">
+            <div class="about-card-main">
+              <div class="code-snippet">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <pre><code><span class="c-key">const</span> <span class="c-var">kennedy</span> = {
+  <span class="c-prop">role</span>: <span class="c-str">"Software Developer"</span>,
+  <span class="c-prop">location</span>: <span class="c-str">"Kenya 🇰🇪"</span>,
+  <span class="c-prop">education</span>: <span class="c-str">"B.Tech ICT - TUM"</span>,
+  <span class="c-prop">passion</span>: <span class="c-str">"Building solutions"</span>,
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>,
+};</code></pre>
+            </div>
+          </div>
+          <div class="about-stat-row">
+            <div class="stat-chip"><strong>4+</strong><span>Years Study</span></div>
+            <div class="stat-chip"><strong>3+</strong><span>Months Attach.</span></div>
+            <div class="stat-chip"><strong>10+</strong><span>Skills</span></div>
+          </div>
+        </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-left">
+          <h3 class="about-heading">Passionate technologist.<br />Problem solver at heart.</h3>
+          <p class="about-body">
+            I am Kennedy Muuo Vicky, a final-year Bachelor of Technology in Information and 
+            Communication Technology student at the <strong>Technical University of Mombasa</strong>.
+            My journey in technology is fuelled by an unwavering passion for crafting digital 
+            solutions that make a tangible difference in people's lives.
+          </p>
+          <p class="about-body">
+            My expertise spans the full development stack — building sleek, responsive frontends 
+            with HTML, CSS, JavaScript, and Bootstrap; architecting reliable backends; and 
+            designing robust network infrastructures. Beyond code, I am equally comfortable 
+            diagnosing hardware faults, troubleshooting printers and peripherals, and delivering 
+            prompt, empathetic IT support.
+          </p>
+          <p class="about-body">
+            I believe technology should be accessible and powerful. Whether I am configuring a 
+            network at EPZA's Athi River headquarters, building a civic platform for the Young 
+            Patriotic Lieutenants, or resolving a critical production issue — I bring the same 
+            methodical energy and genuine care to every challenge.
+          </p>
+
+          <div class="about-pills mt-3">
+            <span class="pill"><i class="fa-solid fa-check-circle me-1"></i>Frontend Dev</span>
+            <span class="pill"><i class="fa-solid fa-check-circle me-1"></i>Backend Dev</span>
+            <span class="pill"><i class="fa-solid fa-check-circle me-1"></i>Networking</span>
+            <span class="pill"><i class="fa-solid fa-check-circle me-1"></i>Hardware Repair</span>
+            <span class="pill"><i class="fa-solid fa-check-circle me-1"></i>IT Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+  <section id="skills" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I do</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+
+      <div class="row g-4 mt-2">
+        <!-- skill cards with progress bars -->
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="50">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-display"></i></div>
+              <div>
+                <h5>Frontend Development</h5>
+                <small>HTML · CSS · JS · Bootstrap</small>
+              </div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+              <div>
+                <h5>Backend Development</h5>
+                <small>PHP · MySQL · Node.js</small>
+              </div>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+              <div>
+                <h5>Networking</h5>
+                <small>LAN · WAN · TCP/IP · Routing</small>
+              </div>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+              <div>
+                <h5>Computer Hardware Repair</h5>
+                <small>Diagnostics · Assembly · Repair</small>
+              </div>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="250">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-headset"></i></div>
+              <div>
+                <h5>Technical Support</h5>
+                <small>Troubleshooting · Help Desk</small>
+              </div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-print"></i></div>
+              <div>
+                <h5>Printer Troubleshooting</h5>
+                <small>HP · Canon · Epson · Laser</small>
+              </div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="350">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+              <div>
+                <h5>Website Development</h5>
+                <small>Responsive · SEO-ready · CMS</small>
+              </div>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <div>
+                <h5>ICT Support Services</h5>
+                <small>System Admin · Maintenance</small>
+              </div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ EDUCATION ═══════════════════════ -->
+  <section id="education" class="section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Academic journey</span>
+        <h2 class="section-title">My <span class="accent">Education</span></h2>
+      </div>
+
+      <div class="timeline mt-5">
+
+        <!-- TUM -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="50">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-year">2022 – 2026</div>
+            <div class="tl-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h4>Technical University of Mombasa</h4>
+            <p class="tl-degree">Bachelor of Technology – Information & Communication Technology</p>
+            <p class="tl-body">
+              Gaining deep expertise in software engineering, networking, databases, 
+              system administration, cybersecurity, and ICT project management.
+            </p>
+            <span class="tl-badge badge-current">In Progress</span>
+          </div>
+        </div>
+
+        <!-- Kalulini -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-year">2018 – 2022</div>
+            <div class="tl-icon"><i class="fa-solid fa-school"></i></div>
+            <h4>Kalulini Boys High School</h4>
+            <p class="tl-degree">Kenya Certificate of Secondary Education (KCSE)</p>
+            <p class="tl-body">
+              Pursued sciences and technical subjects, developing an analytical 
+              mindset and a strong foundation in mathematics and physics.
+            </p>
+            <span class="tl-badge">Grade: B−</span>
+          </div>
+        </div>
+
+        <!-- St. Andrews -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="250">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-year">Completed 2017</div>
+            <div class="tl-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h4>St. Andrews Primary School Malindi</h4>
+            <p class="tl-degree">Kenya Certificate of Primary Education (KCPE)</p>
+            <p class="tl-body">
+              Completed primary education with exceptional marks, laying a 
+              strong academic foundation.
+            </p>
+            <span class="tl-badge">336 Marks</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
+  <section id="experience" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Hands-on work</span>
+        <h2 class="section-title">My <span class="accent">Experience</span></h2>
+      </div>
+
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-9" data-aos="fade-up" data-aos-delay="100">
+          <div class="exp-card">
+            <div class="exp-header">
+              <div class="exp-logo"><i class="fa-solid fa-industry"></i></div>
+              <div>
+                <h4>EPZA Headquarters – Athi River</h4>
+                <p class="exp-subtitle">Industrial Attachment &nbsp;|&nbsp; <span class="accent">May 2025 – August 2025</span></p>
+              </div>
+              <span class="exp-type">Attachment</span>
+            </div>
+
+            <p class="exp-intro">
+              Completed a three-month industrial attachment at the Export Processing Zones 
+              Authority headquarters in Athi River, gaining real-world ICT experience in a 
+              fast-paced government agency environment.
+            </p>
+
+            <div class="row g-3 mt-1">
+              <div class="col-sm-6">
+                <div class="exp-resp-card">
+                  <i class="fa-solid fa-print"></i>
+                  <div>
+                    <strong>Printer Troubleshooting</strong>
+                    <p>Diagnosed and resolved hardware/software printer issues across the organisation.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="exp-resp-card">
+                  <i class="fa-solid fa-network-wired"></i>
+                  <div>
+                    <strong>Network Troubleshooting</strong>
+                    <p>Identified connectivity faults, configured switches, and optimised LAN performance.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="exp-resp-card">
+                  <i class="fa-solid fa-headset"></i>
+                  <div>
+                    <strong>Technical Support</strong>
+                    <p>Provided first and second-line IT support to staff across departments.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="exp-resp-card">
+                  <i class="fa-solid fa-screwdriver-wrench"></i>
+                  <div>
+                    <strong>Hardware & Software Maintenance</strong>
+                    <p>Performed routine maintenance, OS updates, and hardware upgrades.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
+  <section id="certifications" class="section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">My <span class="accent">Certifications</span></h2>
+      </div>
+
+      <div class="row g-4 justify-content-center mt-2">
+
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="50">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-laptop"></i></div>
+            <h5>Ajira Digital Training Program</h5>
+            <p>Government-backed digital skills programme covering freelancing, e-commerce, and online productivity for Kenyan youth.</p>
+            <div class="cert-footer">
+              <span><i class="fa-solid fa-certificate me-1"></i>Ajira Digital</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="150">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h5>ISACA Introductory Certificate</h5>
+            <p>Introductory certification in information systems, audit, control, and assurance — a gateway into cybersecurity governance.</p>
+            <div class="cert-footer">
+              <span><i class="fa-solid fa-certificate me-1"></i>ISACA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="250">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-car-side"></i></div>
+            <h5>Driving Licence — Class B</h5>
+            <p>Licensed to drive Class B motor vehicles, demonstrating responsibility, discipline, and professional readiness.</p>
+            <div class="cert-footer">
+              <span><i class="fa-solid fa-certificate me-1"></i>NTSA Kenya</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+  <section id="projects" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+      </div>
+
+      <div class="row g-4 mt-2">
+
+        <!-- YPL -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
+          <div class="project-card">
+            <div class="project-img project-img-1">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="proj-btn"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                  <a href="#" class="proj-btn proj-btn-live"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i>Live</a>
+                </div>
+              </div>
+              <div class="proj-placeholder">
+                <i class="fa-solid fa-flag"></i>
+                <span>YPL</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+              </div>
+              <h4>Young Patriotic Lieutenants (YPL) Website</h4>
+              <p>A civic engagement platform for the Young Patriotic Lieutenants — featuring membership registration, news, events, and community resources. Built with a mobile-first approach and optimised for low-bandwidth environments.</p>
+              <div class="project-meta">
+                <span><i class="fa-solid fa-calendar-alt me-1"></i>2024</span>
+                <span><i class="fa-solid fa-tag me-1"></i>Civic / Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Company Websites -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+          <div class="project-card">
+            <div class="project-img project-img-2">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="proj-btn"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                  <a href="#" class="proj-btn proj-btn-live"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i>Live</a>
+                </div>
+              </div>
+              <div class="proj-placeholder">
+                <i class="fa-solid fa-building"></i>
+                <span>BIZ</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>PHP</span><span>MySQL</span>
+              </div>
+              <h4>Company Websites & Web Solutions</h4>
+              <p>Designed and developed responsive corporate websites and custom web solutions for local businesses — including service pages, contact forms, admin dashboards, and CMS integrations tailored to each client's brand.</p>
+              <div class="project-meta">
+                <span><i class="fa-solid fa-calendar-alt me-1"></i>2023 – Present</span>
+                <span><i class="fa-solid fa-tag me-1"></i>Business / Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Let's talk</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      </div>
+
+      <div class="row g-5 mt-2">
+
+        <!-- Contact info -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <p class="contact-intro">
+            Whether you're looking for a dedicated developer, need IT support, or simply want 
+            to collaborate — my inbox is always open. Let's build something great together!
+          </p>
+
+          <div class="contact-info-list mt-4">
+            <a href="mailto:kendayroh1@gmail.com" class="contact-info-item">
+              <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <small>Email</small>
+                <p>kendayroh1@gmail.com</p>
+              </div>
+            </a>
+            <a href="https://wa.me/254705556565" class="contact-info-item">
+              <div class="ci-icon ci-green"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <small>WhatsApp</small>
+                <p>+254 705 556 565</p>
+              </div>
+            </a>
+            <div class="contact-info-item">
+              <div class="ci-icon ci-blue"><i class="fa-solid fa-map-marker-alt"></i></div>
+              <div>
+                <small>Location</small>
+                <p>Kenya 🇰🇪</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials mt-4">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="contact-form-wrap">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" class="form-control custom-input" placeholder="John Doe" required />
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" class="form-control custom-input" placeholder="john@email.com" required />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" class="form-control custom-input" placeholder="Project Inquiry" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label>Message</label>
+                    <textarea class="form-control custom-input" rows="5" placeholder="Tell me about your project…" required></textarea>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary-custom w-100">
+                    <i class="fa-solid fa-paper-plane me-2"></i>Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccess" class="form-success d-none">
+              <i class="fa-solid fa-circle-check"></i>
+              <p>Message sent! I'll get back to you shortly.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-bracket">&lt;</span>KMV<span class="brand-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">
+          &copy; <span id="footerYear"></span> Kennedy Muuo Vicky. All rights reserved.
+        </p>
+        <p class="footer-designed">Designed &amp; Developed by <span class="accent">Kennedy Muuo Vicky</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top button -->
+  <button id="scrollTop" class="scroll-top-btn" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
